@@ -42,8 +42,8 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ==================== КОНФИГ ====================
-BOT_TOKEN = os.environ.get("8523441311:AAE0oKcq-YUSpV35FZrUTnA_sL_KyH56YpY", "").strip()
-OWNER_ID = int(os.environ.get("8831698845", "0"))
+BOT_TOKEN = os.environ.get("", "").strip()
+OWNER_ID = int(os.environ.get("", "0"))
 CO_OWNER_ID_RAW = os.environ.get("CO_OWNER_ID", "").strip()
 CO_OWNER_ID = int(CO_OWNER_ID_RAW) if CO_OWNER_ID_RAW else None
 SUPERGROUP_ID_RAW = os.environ.get("SUPERGROUP_ID", "").strip()
